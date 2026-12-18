@@ -59,7 +59,7 @@ const footer=`<section class="csk-brand-partners" aria-label="CUESOUL 브랜드 
 function card(p,i){return `<a class="csk-card" href="/players/${esc(p.slug)}/" aria-label="${esc(p.name_ko)} 선수 프로필 보기">
   ${photo(p.photo,`${p.name_ko} 선수 사진`)}
   <span class="csk-card-index">${String(i+1).padStart(2,'0')}</span><span class="csk-card-union"><img src="/brand/union-player-official.png" alt=""></span><div class="csk-card-info"><div class="csk-card-role">CUESOUL UNION PLAYER</div>
-  <h3 class="csk-card-en">${esc(p.name_en)}</h3><div class="csk-card-kr"><b>${esc(p.name_ko)}</b><span class="csk-card-arrow">↗</span></div></div></a>`;}
+  <h3 class="csk-card-en">${esc(p.name_en)}</h3><div class="csk-card-kr"><span class="csk-card-person"><b>${esc(p.name_ko)}</b>${String(p.nickname ?? '').trim()?`<span class="csk-card-nickname">· ${esc(String(p.nickname).trim())}</span>`:''}</span><span class="csk-card-arrow">↗</span></div></div></a>`;}
 const description=settings.hero_caption || 'CUESOUL KOREA UNION PLAYERS 공식 선수 소개';
 const index=head({title:settings.site_title||'CUESOUL KOREA | UNION PLAYERS',description,profilePath:'/'})+disclaimer+logo+`<main>
 <section class="csk-hero"><div class="csk-board-art"></div><div class="csk-frame csk-hero-inner"><p class="csk-overline csk-micro">CUESOUL KOREA / VICE UNION DARTS FRIENDS</p><div class="csk-hero-official"><img src="/brand/union-player-official.png" alt="Official CUESOUL UNION PLAYER"></div><h1 class="csk-hero-title"><span>THE</span><span class="csk-stroke">UNION.</span></h1><div class="csk-hero-bottom"><p class="csk-hero-description"><strong>각자의 스타일, 하나의 팀.</strong><br>${esc(description)}</p><span class="csk-hero-marker">SCROLL TO MEET THE TEAM ↓</span></div></div></section>
