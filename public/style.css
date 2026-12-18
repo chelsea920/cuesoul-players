@@ -158,3 +158,31 @@ body{margin:0;background:#07111d}
 .csk-root .csk-partner{min-height:90px;display:flex;align-items:center;justify-content:center;padding:15px 25px;background:rgba(255,255,255,.025);border:1px solid rgba(245,199,70,.13)}
 .csk-root .csk-partner img{display:block;max-width:100%;width:auto;height:auto;max-height:61px;object-fit:contain}
 @media(max-width:760px){.csk-root .csk-brand-lockup img{height:41px;max-width:88px}.csk-root .csk-brand-lockup-copy{padding-left:9px}.csk-root .csk-brand-lockup-copy strong{font-size:18px}.csk-root .csk-brand-lockup-copy small{font-size:8px}.csk-root .csk-brand-right{display:flex;gap:0}.csk-root .csk-brand-right span,.csk-root .csk-brand-right b{display:none}.csk-root .csk-brand-right img{height:37px;width:44px}.csk-root .csk-hero-official{max-width:190px}.csk-root .csk-card-union{width:65px;height:28px;top:6px;right:7px}.csk-root .csk-card-index{top:8px}.csk-root .csk-brand-partners-row{grid-template-columns:1fr 1fr;gap:9px}.csk-root .csk-partner{padding:12px;min-height:75px}.csk-root .csk-partner img{max-height:48px}.csk-root .csk-brand-partners-row .csk-partner:last-child{grid-column:span 2}}
+
+
+/* V4 — roster badge top-left, roster number top-right; CMS nickname alongside Korean name */
+.csk-root .csk-card-union {
+  top:12px; left:13px; right:auto; width:72px; height:29px;
+  z-index:4; pointer-events:none;
+}
+.csk-root .csk-card-index {
+  left:auto; right:16px; top:16px;
+  color:rgba(245,199,70,.92); text-shadow:0 1px 6px rgba(0,0,0,.55);
+}
+.csk-root .csk-card-kr { align-items:flex-end; gap:8px; }
+.csk-root .csk-card-person {
+  min-width:0; display:flex; align-items:baseline; flex-wrap:wrap; column-gap:6px; row-gap:2px;
+}
+.csk-root .csk-card-person b { flex-shrink:0; }
+.csk-root .csk-card-nickname {
+  font-family:'Barlow Condensed','Noto Sans KR',sans-serif; font-size:12px;
+  font-weight:700; letter-spacing:.025em; color:#f5c746;
+  overflow-wrap:anywhere; line-height:1.25;
+}
+.csk-root .csk-card-arrow { flex:0 0 auto; line-height:1; }
+@media (max-width:760px) {
+  .csk-root .csk-card-union {left:8px;right:auto;top:7px;width:54px;height:24px;}
+  .csk-root .csk-card-index {right:9px;top:10px;font-size:13px;}
+  .csk-root .csk-card-nickname {font-size:10px;line-height:1.2;}
+  .csk-root .csk-card-person {column-gap:4px;}
+}
