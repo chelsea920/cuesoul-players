@@ -186,3 +186,43 @@ body{margin:0;background:#07111d}
   .csk-root .csk-card-nickname {font-size:10px;line-height:1.2;}
   .csk-root .csk-card-person {column-gap:4px;}
 }
+
+
+/* V5 — mobile finishing adjustments, 2026-12-18.
+   No player data, CMS config or image paths are changed. */
+@media (max-width:760px) {
+  /* Compress oversized hero while retaining the brand hierarchy. */
+  .csk-root .csk-hero { padding:51px 0 52px; }
+  .csk-root .csk-overline { margin-bottom:15px; }
+  .csk-root .csk-hero-official { max-width:180px; margin-bottom:20px; }
+  .csk-root .csk-hero-title {
+    font-size:clamp(69px,16.5vw,122px);
+    margin-bottom:23px;
+  }
+  .csk-root .csk-hero-title .csk-stroke { padding-top:11px; }
+  .csk-root .csk-hero-bottom { padding-top:20px; }
+  .csk-root .csk-hero-marker { margin-top:16px; }
+  .csk-root .csk-board-art { top:80px; }
+
+  /* Increase VICE UNION logo visibility, without crowding CUESOUL. */
+  .csk-root .csk-brand-right img { width:56px; height:46px; }
+
+  /* Remove minimum height and excessive breathing room on sparse profiles. */
+  .csk-root .csk-detail-layout { min-height:0; }
+  .csk-root .csk-detail-content { padding:34px 25px 34px; }
+  .csk-root .csk-detail-description { margin:20px 0 23px; }
+  .csk-root .csk-modal-section { padding:15px 0; }
+  .csk-root .csk-modal-links { padding-top:11px; }
+  .csk-root .csk-modal-links:empty { display:none; }
+  .csk-root .csk-detail-actions { margin-top:20px; padding-top:17px; }
+}
+@media (max-width:520px) {
+  .csk-root .csk-profile-page { padding-bottom:46px; }
+  .csk-root .csk-detail-content { padding:30px 23px 30px; }
+  .csk-root .csk-brand-lockup { gap:8px; }
+  .csk-root .csk-brand-right img { width:54px; height:44px; }
+}
+@media (max-width:360px) {
+  .csk-root .csk-brand-right img { width:48px; height:40px; }
+  .csk-root .csk-hero-title { font-size:66px; }
+}
