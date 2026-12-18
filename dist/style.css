@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
+.csk-root, .csk-root * { box-sizing: border-box; }
+.csk-root { --csk-paper:#f5f0e7; --csk-ink:#07111d; --csk-dim:#9daab6; --csk-gold:#edcb81; --csk-line:rgba(237,203,129,.19); font-family:'Noto Sans KR',system-ui,sans-serif; color:var(--csk-paper); background:#07111d; position:relative; isolation:isolate; width:100%; overflow:clip; -webkit-font-smoothing:antialiased; }
+.csk-root a { color:inherit; text-decoration:none; }
+.csk-root button, .csk-root a { -webkit-tap-highlight-color:transparent; }
+.csk-root .csk-frame { width:min(1400px,calc(100% - 92px)); margin-inline:auto; }
+.csk-root .csk-micro { font-family:'Barlow Condensed','Arial Narrow',sans-serif; letter-spacing:.21em; font-size:13px; font-weight:700; text-transform:uppercase; }
+.csk-root .csk-faint { color:#a5afbb; }
+.csk-root .csk-gold { color:var(--csk-gold); }
+.csk-root .csk-rule { height:1px; background:var(--csk-line); }
+.csk-root .csk-brand-bar { padding:19px 0; border-bottom:1px solid var(--csk-line); background:rgba(3,13,26,.78); }
+.csk-root .csk-brand-bar-inner { display:flex; align-items:center; justify-content:space-between; gap:15px; }
+.csk-root .csk-brand-name { display:flex; align-items:baseline; gap:12px; font-family:'Barlow Condensed','Arial Narrow',sans-serif; font-size:25px; font-weight:900; letter-spacing:.04em; }
+.csk-root .csk-brand-name small { font-size:11px; font-weight:600; letter-spacing:.13em; color:var(--csk-gold); }
+.csk-root .csk-brand-right { font-size:11px; font-weight:600; letter-spacing:.14em; color:#b8c5d4; }
+.csk-root .csk-hero { position:relative; overflow:hidden; padding:95px 0 116px; background:radial-gradient(circle at 76% 42%,rgba(22,71,101,.34),transparent 32%),radial-gradient(circle at 15% 15%,rgba(20,43,65,.42),transparent 42%),linear-gradient(120deg,#081421,#0b1b2a 58%,#07111d); }
+.csk-root .csk-hero::after { content:''; position:absolute; inset:0; opacity:.18; background-image:linear-gradient(120deg, transparent 48.7%,rgba(245,240,231,.18) 49%,transparent 49.4%),linear-gradient(90deg,rgba(245,240,231,.08) 1px, transparent 1px); background-size:520px 520px,90px 90px; pointer-events:none; }
+.csk-root .csk-hero-inner { position:relative; z-index:1; }
+.csk-root .csk-overline { display:flex; gap:15px; align-items:center; color:var(--csk-gold); margin:0 0 20px; }
+.csk-root .csk-overline::before { content:''; width:28px; height:2px; background:currentColor; }
+.csk-root .csk-hero-title { font-family:'Barlow Condensed','Arial Narrow',Impact,sans-serif; font-size:clamp(84px,12.4vw,190px); font-weight:900; line-height:.73; letter-spacing:-.022em; margin:0 0 47px; text-transform:uppercase; position:relative; }
+.csk-root .csk-hero-title span { display:block; }
+.csk-root .csk-hero-title .csk-stroke { -webkit-text-stroke:1.2px rgba(246,241,231,.7); color:transparent; padding-top:16px; }
+.csk-root .csk-hero-bottom { display:flex; gap:50px; align-items:flex-end; justify-content:space-between; border-top:1px solid var(--csk-line); padding-top:25px; }
+.csk-root .csk-hero-description { margin:0; color:#ced7df; max-width:690px; font-size:15px; line-height:1.95; font-weight:400; word-break:keep-all; }
+.csk-root .csk-hero-description strong { color:#fff; }
+.csk-root .csk-hero-marker { white-space:nowrap; font-family:'Barlow Condensed',sans-serif; letter-spacing:.18em; font-size:12px; color:var(--csk-gold); }
+.csk-root .csk-board-art { position:absolute; width:420px; aspect-ratio:1; right:3%; top:6%; border-radius:50%; border:2px solid rgba(237,203,129,.13); box-shadow:0 0 0 58px rgba(237,203,129,.027),0 0 0 116px rgba(237,203,129,.023),inset 0 0 0 42px rgba(237,203,129,.025); opacity:.86; pointer-events:none; }
+.csk-root .csk-board-art::before {content:''; position:absolute; inset:24%; border:1px solid rgba(237,203,129,.22); border-radius:50%; box-shadow:0 0 0 45px rgba(237,203,129,.025),inset 0 0 0 50px rgba(237,203,129,.03);}
+.csk-root .csk-board-art::after {content:''; position:absolute; top:50%; left:0; width:100%; height:1px; background:rgba(237,203,129,.16); transform:rotate(-31deg);}
+.csk-root .csk-roster { padding:91px 0 110px; background:#07111d; position:relative; }
+.csk-root .csk-section-heading { display:flex; justify-content:space-between; align-items:end; gap:35px; margin-bottom:36px; }
+.csk-root .csk-section-heading h2 {font-family:'Barlow Condensed',sans-serif; font-size:clamp(45px,6.5vw,85px); line-height:.9; letter-spacing:.012em; margin:13px 0 0; font-weight:800; }
+.csk-root .csk-section-number {font-family:'Barlow Condensed',sans-serif; color:var(--csk-gold); font-size:70px; line-height:1; font-weight:600; }
+.csk-root .csk-section-number em {font-style:normal; color:#7e8a96; font-size:19px; vertical-align:super; margin-left:8px; }
+.csk-root .csk-intro-line { border-top:1px solid var(--csk-line); padding:15px 0 35px; display:flex; justify-content:space-between; gap:20px; color:var(--csk-dim); font-size:12px; }
+.csk-root .csk-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+.csk-root .csk-card { position:relative; display:block; aspect-ratio:.73; overflow:hidden; background:#102435; border:1px solid rgba(255,255,255,.08); outline-offset:5px; }
+.csk-root .csk-card:focus-visible {outline:2px solid var(--csk-gold);}
+.csk-root .csk-card::before {content:''; position:absolute; inset:0; z-index:2; background:linear-gradient(180deg,transparent 28%,rgba(2,8,17,.03) 45%,rgba(2,9,19,.92) 100%); pointer-events:none; }
+.csk-root .csk-card::after { content:''; position:absolute; z-index:4; top:18px; right:18px; width:22px; height:22px; border-top:1px solid var(--csk-gold); border-right:1px solid var(--csk-gold); transition:transform .25s; }
+.csk-root .csk-card:hover::after { transform:translate(4px,-4px); }
+.csk-root .csk-photo { width:100%; height:100%; object-fit:cover; object-position:center 22%; display:block; transition:transform .52s ease,filter .52s ease; filter:saturate(.82) contrast(1.02); }
+.csk-root .csk-card:hover .csk-photo { transform:scale(1.055); filter:saturate(1.02) contrast(1.05); }
+.csk-root .csk-no-photo {position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(138deg,#12283a,#071420 70%);font-family:'Barlow Condensed',sans-serif;font-size:clamp(50px,6vw,104px);font-weight:900;letter-spacing:-.04em;color:rgba(237,203,129,.17)}
+.csk-root .csk-no-photo small {font-family:'Noto Sans KR',sans-serif;position:absolute;bottom:35%;font-size:11px;letter-spacing:.1em;font-weight:400;color:#708696}
+.csk-root .csk-card-index { position:absolute; z-index:4; top:17px; left:20px; font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:15px; color:var(--csk-gold); }
+.csk-root .csk-card-info { position:absolute; z-index:3; bottom:0; left:0; right:0; padding:0 22px 24px; }
+.csk-root .csk-card-role { color:var(--csk-gold); font-family:'Barlow Condensed',sans-serif; letter-spacing:.18em; font-size:11px; font-weight:700; margin-bottom:6px; }
+.csk-root .csk-card-en {font-family:'Barlow Condensed',sans-serif; font-size:clamp(27px,3.1vw,42px); line-height:.94; font-weight:800; letter-spacing:.008em; margin:0 0 10px; text-wrap:balance;}
+.csk-root .csk-card-kr {display:flex; align-items:center; justify-content:space-between; gap:8px; color:#c6d0db; font-size:12px; }
+.csk-root .csk-card-kr b {font-weight:600;}
+.csk-root .csk-card-arrow {color:var(--csk-gold); font-size:23px; font-family:Arial,sans-serif;}
+.csk-root .csk-banner { border-top:1px solid var(--csk-line); border-bottom:1px solid var(--csk-line); padding:55px 0; background:linear-gradient(135deg,#101f30,#0b1724 70%); }
+.csk-root .csk-banner-inner {display:flex;justify-content:space-between;align-items:center;gap:28px;}
+.csk-root .csk-banner h3 { font-family:'Barlow Condensed',sans-serif; font-size:clamp(28px,4.3vw,59px); line-height:1; margin:10px 0 0; font-weight:800; }
+.csk-root .csk-banner-button {font-family:'Barlow Condensed',sans-serif;font-size:14px;letter-spacing:.15em;border:1px solid var(--csk-gold);padding:18px 27px;white-space:nowrap;transition:background .2s,color .2s;}
+.csk-root .csk-banner-button:hover {background:var(--csk-gold);color:#07111d;}
+.csk-root .csk-footer-bar {padding:24px 0 32px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:.11em;color:#7f90a1;}
+.csk-root .csk-modal { display:none; position:fixed; inset:0; z-index:999999; align-items:center; justify-content:center; padding:30px; background:rgba(1,7,13,.90); backdrop-filter:blur(12px); overflow-y:auto; }
+.csk-root .csk-modal:target {display:flex;}
+.csk-root .csk-modal-screen {position:fixed;inset:0;cursor:default;}
+.csk-root .csk-modal-panel {display:grid;grid-template-columns:43% 57%;position:relative;width:min(100%,1060px);max-height:calc(100vh - 60px);overflow:auto;background:#0c1c2a;border:1px solid rgba(237,203,129,.36);box-shadow:0 36px 130px rgba(0,0,0,.65);}
+.csk-root .csk-modal-photo {min-height:620px;position:relative;background:#142b3c;}
+.csk-root .csk-modal-photo .csk-photo {object-position:center 20%;}
+.csk-root .csk-modal-content {padding:64px 58px 42px;}
+.csk-root .csk-modal-close {position:absolute;right:16px;top:16px;z-index:10;display:grid;place-items:center;font:normal 28px Arial,sans-serif;width:40px;height:40px;color:#fff;background:#06121d;border:1px solid rgba(237,203,129,.5);}
+.csk-root .csk-modal-close:hover {background:#283c4f;}
+.csk-root .csk-modal-name {font-family:'Barlow Condensed',sans-serif;font-size:clamp(51px,5vw,73px);font-weight:800;line-height:.9;margin:22px 0 14px;text-transform:uppercase;}
+.csk-root .csk-modal-ko {font-size:20px;font-weight:700; margin:0 0 8px;}
+.csk-root .csk-modal-nick {font-family:'Barlow Condensed',sans-serif;color:var(--csk-gold);letter-spacing:.15em;font-size:16px;}
+.csk-root .csk-modal-desc {font-size:13px;color:#c0ced7;line-height:2;margin:26px 0 30px;}
+.csk-root .csk-modal-section {padding:20px 0;border-top:1px solid var(--csk-line);display:grid;grid-template-columns:112px 1fr;gap:18px;}
+.csk-root .csk-modal-label {font-family:'Barlow Condensed',sans-serif;color:var(--csk-gold);letter-spacing:.12em;font-size:14px;font-weight:700;}
+.csk-root .csk-modal-value {font-size:12px;line-height:1.9;color:#e0e5e8;white-space:pre-line;}
+.csk-root .csk-modal-links {display:flex;flex-wrap:wrap;gap:9px;padding-top:17px;}
+.csk-root .csk-modal-link {font-size:11px;border:1px solid rgba(237,203,129,.5);padding:11px 14px;letter-spacing:.05em;}
+.csk-root .csk-modal-link:hover {background:#edcb81;color:#07111d;}
+@media (max-width:1150px) {.csk-root .csk-grid{grid-template-columns:repeat(3,minmax(0,1fr));}.csk-root .csk-modal-content{padding:54px 36px 35px}.csk-root .csk-modal-photo{min-height:570px}}
+@media (max-width:760px) {.csk-root .csk-frame{width:calc(100% - 36px)}.csk-root .csk-brand-right{display:none}.csk-root .csk-hero{padding:86px 0 72px}.csk-root .csk-hero-title{font-size:clamp(74px,18vw,130px);margin-bottom:34px}.csk-root .csk-board-art{right:-150px;top:110px;width:280px}.csk-root .csk-hero-bottom{display:block}.csk-root .csk-hero-marker{margin-top:25px}.csk-root .csk-roster{padding:65px 0}.csk-root .csk-section-heading{margin-bottom:24px}.csk-root .csk-section-number{font-size:46px}.csk-root .csk-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.csk-root .csk-card-info{padding:0 13px 15px}.csk-root .csk-card-en{font-size:clamp(23px,5.2vw,42px)}.csk-root .csk-card-index{left:13px;top:11px}.csk-root .csk-card-role{font-size:9px;letter-spacing:.1em}.csk-root .csk-card-kr{font-size:11px}.csk-root .csk-banner-inner{display:block}.csk-root .csk-banner-button{display:inline-block;margin-top:24px}.csk-root .csk-modal{padding:12px}.csk-root .csk-modal-panel{display:block;max-height:calc(100vh - 24px)}.csk-root .csk-modal-photo{min-height:0;height:260px}.csk-root .csk-modal-photo .csk-photo{object-position:center 25%}.csk-root .csk-modal-content{padding:25px 23px 28px}.csk-root .csk-modal-name{margin:13px 0;font-size:50px}.csk-root .csk-modal-section{grid-template-columns:92px 1fr;gap:10px}.csk-root .csk-modal-close{top:10px;right:10px}}
+@media (max-width:380px) {.csk-root .csk-grid{gap:8px}.csk-root .csk-card-info{padding:0 10px 12px}.csk-root .csk-card-en{font-size:22px}.csk-root .csk-brand-name{font-size:21px}.csk-root .csk-brand-name small{font-size:9px}}
+@media (prefers-reduced-motion:reduce){.csk-root .csk-photo,.csk-root .csk-card::after{transition:none}}
+
+/* Standalone Cloudflare Pages additions */
+:root{color-scheme:dark}
+html{scroll-behavior:smooth}
+body{margin:0;background:#07111d}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.csk-root .csk-demo-banner{background:#e8c780;color:#13233a;text-align:center;font:700 11px/1.7 'Noto Sans KR',sans-serif;padding:8px 14px;letter-spacing:.01em}
+.csk-root .csk-brand-name{text-decoration:none}
+.csk-root .csk-empty{margin:0;padding:60px 0;color:#aebbc7;font-size:15px}
+.csk-root .csk-profile-page{padding:48px 0 120px;background:radial-gradient(circle at 80% 5%,rgba(20,66,93,.22),transparent 40%),#07111d;min-height:70vh}
+.csk-root .csk-profile-breadcrumb{font:600 12px/1.6 'Barlow Condensed',sans-serif;letter-spacing:.12em;color:#9daebd;display:flex;align-items:center;gap:13px;margin-bottom:40px;flex-wrap:wrap}
+.csk-root .csk-profile-breadcrumb strong{color:#edcb81}
+.csk-root .csk-detail-layout{display:grid;grid-template-columns:minmax(0,42%) minmax(0,58%);gap:0;border:1px solid rgba(237,203,129,.25);background:#0c1b2b;min-height:650px}
+.csk-root .csk-detail-photo{position:relative;min-height:650px;background:#132c40;overflow:hidden}
+.csk-root .csk-detail-photo>.csk-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.csk-root .csk-detail-photo::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(1,8,20,.58));pointer-events:none}
+.csk-root .csk-detail-badge{position:absolute;z-index:2;left:32px;bottom:26px;font:700 14px 'Barlow Condensed',sans-serif;letter-spacing:.15em;color:#edcb81}
+.csk-root .csk-detail-content{padding:75px clamp(26px,5vw,75px) 58px}
+.csk-root .csk-detail-name{font:800 clamp(52px,6vw,88px)/.9 'Barlow Condensed',Impact,sans-serif;text-transform:uppercase;margin:24px 0 19px;overflow-wrap:anywhere}
+.csk-root .csk-detail-ko{font:700 24px/1.35 'Noto Sans KR',sans-serif;margin:0}
+.csk-root .csk-detail-ko small{font:600 15px 'Barlow Condensed',sans-serif;color:#edcb81;letter-spacing:.08em}
+.csk-root .csk-detail-description{margin:29px 0 36px;font:400 14px/1.9 'Noto Sans KR',sans-serif;color:#c2d1dc;word-break:keep-all}
+.csk-root .csk-detail-actions{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid rgba(237,203,129,.2);color:#cbd2d9;font:700 11px 'Noto Sans KR',sans-serif}
+.csk-root .csk-share{appearance:none;border:1px solid #edcb81;color:#edcb81;background:transparent;cursor:pointer;padding:12px 16px;font:inherit}
+.csk-root .csk-share:hover{background:#edcb81;color:#07111d}
+.csk-root .csk-missing{text-align:center;padding:160px 24px}
+.csk-root .csk-missing h1{font:900 110px 'Barlow Condensed',sans-serif;color:#edcb81;margin:0}
+.csk-root .csk-missing p{font-size:17px;color:#c5ced6}
+.csk-root .csk-missing a{display:inline-block;margin:35px 0 0;border:1px solid #edcb81;padding:14px 20px}
+@media (max-width:850px){.csk-root .csk-detail-layout{display:block}.csk-root .csk-detail-photo{min-height:0;height:min(82vw,520px)}.csk-root .csk-detail-content{padding:46px 25px 48px}}
+@media (max-width:520px){.csk-root .csk-detail-name{font-size:56px}.csk-root .csk-detail-ko{font-size:19px}.csk-root .csk-profile-page{padding:25px 0 70px}.csk-root .csk-profile-breadcrumb{margin-bottom:20px}}
+
+/* V2 — source-photo portraits and deliberate empty-photo placeholders */
+.csk-root .csk-card {background:radial-gradient(ellipse at 50% 62%,#183b55 0%,#0d2132 55%,#081521 100%);}
+.csk-root .csk-card .csk-photo {object-fit:contain;object-position:center bottom;filter:none;position:relative;z-index:1;}
+.csk-root .csk-card:hover .csk-photo {filter:none;transform:scale(1.025);}
+.csk-root .csk-no-photo {background:radial-gradient(circle at 50% 38%,#1b354a,#0a1828 66%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;overflow:hidden;}
+.csk-root .csk-no-photo::before {content:"";position:absolute;inset:15%;border:1px solid rgba(237,203,129,.09);border-radius:50%;aspect-ratio:1;max-height:60%;align-self:center;}
+.csk-root .csk-placeholder-mark {font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(70px,9vw,136px);font-weight:800;line-height:1;letter-spacing:0;color:rgba(237,203,129,.12);}
+.csk-root .csk-placeholder-label {font-family:'Barlow Condensed',sans-serif;font-size:12px;letter-spacing:.21em;color:#90a6b7;font-weight:700;position:relative;z-index:1;}
+.csk-root .csk-detail-visual {position:relative;min-width:0;background:#0c2132;}
+.csk-root .csk-detail-visual .csk-detail-photo {background:radial-gradient(ellipse at 50% 65%,#1c435d,#0c2132 65%,#081723);min-height:650px;height:650px;}
+.csk-root .csk-detail-visual .csk-detail-photo>.csk-photo {object-fit:contain;object-position:center bottom;}
+.csk-root .csk-gallery-strip {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:16px;background:#091925;border-top:1px solid rgba(237,203,129,.18);}
+.csk-root .csk-gallery-thumb {cursor:pointer;aspect-ratio:1;min-width:0;background:#153045;border:1px solid rgba(237,203,129,.15);padding:0;overflow:hidden;opacity:.72;transition:opacity .2s,border-color .2s;}
+.csk-root .csk-gallery-thumb img {width:100%;height:100%;object-fit:contain;object-position:center bottom;}
+.csk-root .csk-gallery-thumb.is-active,.csk-root .csk-gallery-thumb:hover,.csk-root .csk-gallery-thumb:focus-visible {opacity:1;border-color:#edcb81;outline:none;}
+.csk-root .csk-detail-visual .csk-no-photo .csk-placeholder-mark {font-size:165px;}
+@media(max-width:850px) {.csk-root .csk-detail-visual .csk-detail-photo{height:min(110vw,600px);min-height:0;}.csk-root .csk-gallery-strip{gap:8px;padding:10px}}
+@media(max-width:520px) {.csk-root .csk-gallery-thumb{aspect-ratio:1.15}.csk-root .csk-card .csk-placeholder-label{font-size:10px;letter-spacing:.09em}.csk-root .csk-card .csk-placeholder-mark{font-size:66px}}
+
+.csk-root .csk-card .csk-placeholder-label{position:absolute;top:49%;left:0;right:0;width:100%;text-align:center;opacity:.86;transform:none;z-index:2}
+.csk-root .csk-card .csk-placeholder-mark{transform:translateY(-45px)}
