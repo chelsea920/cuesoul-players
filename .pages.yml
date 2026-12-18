@@ -1,0 +1,119 @@
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: players
+    label: UNION PLAYER 선수 관리
+    type: collection
+    path: content/players
+    view:
+      primary: name_ko
+      fields:
+        - name_ko
+        - name_en
+        - published
+        - sort_order
+    fields:
+      - name: name_ko
+        label: 선수명 (한글)
+        type: string
+        required: true
+
+      - name: name_en
+        label: 선수명 (영문)
+        type: string
+        required: true
+
+      - name: photo
+        label: 대표 프로필 사진
+        type: image
+
+      - name: photo_secondary_1
+        label: 추가 사진 1
+        type: image
+
+      - name: photo_secondary_2
+        label: 추가 사진 2
+        type: image
+
+      - name: photo_secondary_3
+        label: 추가 사진 3
+        type: image
+
+      - name: nickname
+        label: 닉네임
+        type: string
+
+      - name: country
+        label: 국가
+        type: string
+
+      - name: intro
+        label: 선수 소개
+        type: text
+
+      - name: barrel
+        label: 사용 배럴
+        type: string
+
+      - name: flight
+        label: 사용 플라이트
+        type: string
+
+      - name: phoenix_rating
+        label: Phoenix 레이팅
+        type: string
+
+      - name: perfect_ranking
+        label: PERFECT KOREA 랭킹
+        type: string
+
+      - name: achievements
+        label: 주요 대회 성적
+        type: text
+
+      - name: instagram
+        label: 인스타그램
+        type: string
+
+      - name: youtube
+        label: YouTube
+        type: string
+
+      - name: shop_url
+        label: 상품 구매 링크
+        type: string
+
+      - name: sort_order
+        label: 표시 순서
+        type: number
+
+      - name: published
+        label: 홈페이지 공개
+        type: boolean
+
+  - name: site
+    label: 사이트 기본 설정
+    type: file
+    path: content/site.json
+    fields:
+      - name: site_title
+        label: 사이트 제목
+        type: string
+
+      - name: hero_caption
+        label: 메인 소개 문구
+        type: text
+
+      - name: demo_mode
+        label: 시안 모드
+        type: boolean
+
+      - name: site_url
+        label: 홈페이지 주소
+        type: string
+
+      - name: store_url
+        label: 쇼핑몰 주소
+        type: string
