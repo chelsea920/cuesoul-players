@@ -1,8 +1,13 @@
 {
   "name_ko": "비달 데 라 크루즈",
   "name_en": "VIDAL DE LA CRUZ",
+  "photo": "/images/비달 유니폼 팔짱.png",
+  "photo_secondary_1": "/images/비달 유니폼 턱.png",
+  "photo_secondary_2": "/images/비달 유니폼 샷.png",
+  "photo_secondary_3": "/images/비달 유니폼 차렷.png",
   "nickname": "NYTRO",
   "country": "U.S",
+  "intro": "CUESOUL KOREA / ViceUnionDartsFriends CEO",
   "sort_order": 8,
   "published": true
 }
