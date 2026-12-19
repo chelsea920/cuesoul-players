@@ -11,7 +11,7 @@ const shop = safeExternalUrl(settings.store_url) || 'https://viceuniondartsfrien
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, s => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
 function safeExternalUrl(v) { try { const url = new URL(String(v || '')); return url.protocol === 'https:' ? url.toString() : ''; } catch { return ''; } }
 function safeSiteUrl(v) { return safeExternalUrl(v).replace(/\/$/, ''); }
-function safeImage(v) { const a = String(v ?? '').trim(); return a.startsWith('/images/') && !a.includes('..') && !/[\s<>"']/.test(a) ? a : ''; }
+function safeImage(v) { const a = String(v ?? '').trim(); return a.startsWith('/images/') && !a.includes('..') && !/[<>"'\x00-\x1F\x7F]/.test(a) ? a : ''; }
 function safeName(v) { return String(v ?? '').trim().slice(0,120); }
 function ensure(p) { fs.mkdirSync(p, {recursive:true}); }
 function write(name, contents) { const dest=path.join(out,name); ensure(path.dirname(dest)); fs.writeFileSync(dest,contents,'utf8'); }
