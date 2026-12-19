@@ -1,6 +1,10 @@
 {
   "name_ko": "마크 이안 필로",
   "name_en": "MARK IAN PILO",
+  "photo": "/images/마크이안 유니폼 팔짱.png",
+  "photo_secondary_1": "/images/마크이안 유니폼 턱.png",
+  "photo_secondary_2": "/images/마크이안 유니폼 샷.png",
+  "photo_secondary_3": "/images/마크이안 유니폼 차렷.png",
   "nickname": "The Stoic Marksman",
   "country": "Philippines",
   "sort_order": 5,
