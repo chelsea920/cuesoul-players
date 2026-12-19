@@ -1,8 +1,13 @@
 {
   "name_ko": "올리버 아포스톨",
   "name_en": "OLIVER APOSTOL",
+  "photo": "/images/올리버 유니폼 팔짱.png",
+  "photo_secondary_1": "/images/올리버 유니폼 턱.png",
+  "photo_secondary_2": "/images/올리버 유니폼 샷.png",
+  "photo_secondary_3": "/images/올리버 유니폼 차렷.png",
   "nickname": "TRAVIESO",
   "country": "Philippines",
+  "intro": "PERFECT KOREA 투어에 참가중인 필리핀 국적의 다트선수\nPERFECT KOREA 최초 외국인 우승자",
   "sort_order": 4,
   "published": true
 }
