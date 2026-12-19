@@ -226,3 +226,42 @@ body{margin:0;background:#07111d}
   .csk-root .csk-brand-right img { width:48px; height:40px; }
   .csk-root .csk-hero-title { font-size:66px; }
 }
+
+/* V7 — CUESOUL identity: "BE UNIQUE. BE AWESOME." + geometric triangular motif.
+   Only presentation has changed. Portraits, player JSON, Pages CMS fields, and links are preserved. */
+.csk-root .csk-hero-title-v7 {
+  font-size:clamp(76px,9.15vw,148px);
+  line-height:.80;
+  letter-spacing:-.018em;
+  margin-bottom:38px;
+}
+.csk-root .csk-hero-title-v7 span {white-space:nowrap;}
+.csk-root .csk-hero-title-v7 .csk-stroke {padding-top:16px;}
+/* Replace the former concentric circular dartboard ornament with triangular linework. */
+.csk-root .csk-board-art {
+  width:min(48vw,620px); aspect-ratio:1; top:3%; right:0;
+  border:0; border-radius:0; box-shadow:none; opacity:.62;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23F5C746' stroke-linejoin='miter'%3E%3Cpath d='M300 42L568 508H32Z' stroke-width='1.7' opacity='.52'/%3E%3Cpath d='M300 115L501 466H99Z' stroke-width='2.2' opacity='.43'/%3E%3Cpath d='M300 194L434 425H166Z' stroke-width='1.7' opacity='.43'/%3E%3Cpath d='M300 269L374 396H226Z' stroke-width='1.8' opacity='.50'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+  transform:rotate(-7deg);
+}
+.csk-root .csk-board-art::before,
+.csk-root .csk-board-art::after {display:none;content:none;}
+/* Keep photo placeholders cohesive with the official triangular emblem. */
+.csk-root .csk-no-photo {background:linear-gradient(138deg,#12283a,#0a1828 72%);}
+.csk-root .csk-no-photo::before {
+  inset:15% 8% 24%; width:auto; max-height:none; height:auto;
+  border:0; border-radius:0; box-shadow:none; opacity:.48;
+  aspect-ratio:auto; align-self:stretch;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23F5C746' stroke-linejoin='miter'%3E%3Cpath d='M300 42L568 508H32Z' stroke-width='1.7' opacity='.52'/%3E%3Cpath d='M300 115L501 466H99Z' stroke-width='2.2' opacity='.43'/%3E%3Cpath d='M300 194L434 425H166Z' stroke-width='1.7' opacity='.43'/%3E%3Cpath d='M300 269L374 396H226Z' stroke-width='1.8' opacity='.50'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+}
+.csk-root .csk-placeholder-mark {display:none;}
+.csk-root .csk-placeholder-label {font-size:12px;letter-spacing:.19em;}
+.csk-root .csk-card .csk-placeholder-label {top:51%;}
+@media(max-width:760px) {
+  .csk-root .csk-hero-title-v7 {font-size:clamp(54px,12.7vw,92px);line-height:.84;margin-bottom:26px;}
+  .csk-root .csk-hero-title-v7 .csk-stroke {padding-top:12px;}
+  .csk-root .csk-board-art {width:75vw;top:10%;right:-22%;opacity:.43;}
+}
+@media(max-width:390px) {
+  .csk-root .csk-hero-title-v7 {font-size:clamp(46px,12.9vw,54px);letter-spacing:-.022em;}
+}
