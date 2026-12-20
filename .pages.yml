@@ -64,7 +64,7 @@ content:
         type: string
 
       - name: phoenix_rating
-        label: Phoenix 레이팅
+        label: 레이팅 (Phoenix / DARTSLIVE)
         type: string
 
       - name: perfect_ranking
