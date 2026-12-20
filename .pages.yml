@@ -65,11 +65,7 @@ content:
 
       - name: phoenix_rating
         label: 레이팅 (Phoenix / DARTSLIVE)
-        type: string
-
-      - name: perfect_ranking
-        label: PERFECT KOREA 랭킹
-        type: string
+        type: string  
 
       - name: achievements
         label: 주요 대회 성적
